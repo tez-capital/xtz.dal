@@ -17,11 +17,11 @@
 	linux-arm64: {
 		dal-node: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/arm64-octez-dal-node
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/arm64-octez-dal-node
 			}
-			sha256: ba0a9a6c3817609f1de01c039bbcbbfea66f3b05adb33d7f2e3e953e32c1c582
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/arm64/octez-dal-node
-			version: "25.3"
+			sha256: 522fc0e4a855a2f25987f23fe65dbd3d199426ef5db424e5aa1cbda3a428ba10
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/arm64/octez-dal-node
+			version: "26.0"
 		}
 		prism: {
 			sha256: 4b8b51bc6bf7a4de3938a1aa36e4d6bc07dcceebe9de5052ad1d2f158ba550b3
@@ -32,11 +32,11 @@
 	linux-x86_64: {
 		dal-node: {
 			mirrors: {
-				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-25.3/25.3/x86_64-octez-dal-node
+				gitlab: https://gitlab.com/api/v4/projects/3836952/packages/generic/octez-binaries-26.0/26.0/x86_64-octez-dal-node
 			}
-			sha256: e2bdaa7ae0485af33e014abcfc8103f5aebaaaf34aa84efb845c8d3fd83bd4e9
-			url: https://octez.tezos.com/releases/octez-v25.3/binaries/x86_64/octez-dal-node
-			version: "25.3"
+			sha256: f433aa650a41728aa1ca30f725d9e03fa379383de9e4e3e2bb2cfd8c36483be9
+			url: https://octez.tezos.com/releases/octez-v26.0/binaries/x86_64/octez-dal-node
+			version: "26.0"
 		}
 		prism: {
 			sha256: 184e10f55a2b5de60a26682207325d3b0addfcce5e02f328be37272013dd2445
